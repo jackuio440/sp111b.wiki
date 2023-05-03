@@ -1,5 +1,9 @@
 本專案根據 https://github.com/jserv/facebooc 所研究出的一份報告
+
 [LICENSE](https://github.com/jserv/facebooc/blob/master/LICENSE)
+
+這裡所研究的是該專案的主程式
+並新增我所看懂之註解
 ```C
 #include <signal.h>
 #include <sqlite3.h>
